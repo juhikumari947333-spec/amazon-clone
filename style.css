@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+.navbar {
+   height:60px ;
+   background-color: #0F1111;
+   display: flex;
+   align-items: center;
+    justify-content: space-evenly;
+}
+   
+.nav-logo{
+    height: 50px;
+    width: 114px;
+}
+.logo{
+    background-image: url("amazon_logo.png");
+    background-size:cover;
+    height: 50px;
+    width: 100%;
+}
+.border{
+    border: 1px solid transparent;
+}
+.border:hover{
+    border: 1px solid white ;
+}
+/* box 2 */
+
+.add-first{
+     font-size: 0.85rem;
+     color:#CCCCCC;
+     margin-left :20px; 
+}
+.add-second{
+    font-size: 1 rem;
+    color:white;
+    margin: 3px;
+}
+.fa-location-dot{
+    color: white;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+
+/* box 3 */
+
+.search-input{
+    border: none; 
+    height: 100%; 
+    width: 100%;
+    font-size: 1rem;
+}
+.search-select{
+  height: 100%;
+  width: 50px;
+  background-color: #f3f3f3;
+  text-align: center;
+   border-top-left-radius: 4px;
+   border-bottom-right-radius: 4px;
+   border: none;
+}
+.nav-search {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color:pink; 
+    width: 620px;
+    height: 40px;
+    border-radius: 4px;
+    margin-left: 20px;
+    overflow: hidden;
+}
+.nav-search:hover{
+    border: 3px solid orange;
+}
+.search-icon{
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    background-color:rgb(243, 206, 43) ;
+    height: 100%;
+    color: #0F1111;
+
+}
+/* box 4 */
+span{
+    font-size: 0.75rem;
+}
+.nav-signin{
+    color: #f3f3f3;
+}
+.nav-second{
+    font-size: 0.87rem;
+    font-weight: 700;
+}
+.nav-return{
+    color: white;
+}
+/* box 6 */
+.nav-cart{
+    color: #f3f3f3;
+    font-size: 0.87rem;
+    font-weight: 700;
+}
+.nav-cart i{
+    font-size: 30px;
+}
+/* panel */
+.panel{
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.panel-option p{
+    display: inline;
+    margin-left: 15px;
+}
+.panel-option{
+    width: 70%;
+    font-size: 0.87rem;
+    
+}
+.panel-deals{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+/* hero-section */
+.hero-section{
+    background-image: url("hero_image.jpg");
+    background-size: cover;
+    height:350px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.hero-msg{
+    background-color: white;
+   height: 40px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-size: 0.94rem;
+   width: 90%;
+   margin-bottom:27px;
+   
+}
+.hero-msg a {
+   color: #2162A1;
+   text-decoration: underline;
+   font-size: 0.94rem;
+}
+/* shop-section */
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+}
+.box{
+    height: 400px;
+    width:23%;
+    /* border:2px solid black; */
+    background-color: white;
+    padding: 20px 0px 15px 0px;
+    margin-top: 15px;
+}
+.box-image{
+    height: 303px;
+    background-size: cover;
+    margin: 1rem 0rem 1rem 0rem ;
+}
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem ;
+}
+.box-content p{
+    color: #007185 ;
+}
+/* footer */
+.foot-panel1{
+    background-color: #37475A;
+    color: white;
+    font-size: 0.85rem;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot-panel2 p{
+  font-size: 1rem;
+  font-weight: 700;
+  margin-top: 30px;
+}
+.foot-panel2{
+    display: flex;
+    background-color: #222f3d;
+    color:white ;
+    height: 500px;
+    justify-content: space-evenly;
+}
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color:#DDDDDD ;
+}
+.foot-panel3{
+    background-color: #222f3d;
+    color: white                        ;
+    border-top: 0.5px solid white ;
+    height:70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+    display: inline-block;
+}
+.foot-panel4{
+    background-color: #0F1111;
+    color: white;
+    height: 100px;
+    font-size: 0.75rem;
+    text-align: center;
+    
+}
+.pages{
+    padding-top: 25px ;
+}
+.copyright{
+    padding-bottom: 5px;
+}
+
+
+    /* --- Purane media query ko hata kar ise copy-paste karein --- */
+
+@media (max-width: 768px) {
+    
+    /* 1. Navbar ki height auto karenge taaki content overlap na ho */
+    .navbar {
+        height: auto !important; 
+        min-height: 120px !important; /* Minimum itni height milegi */
+        flex-wrap: wrap !important;
+        padding-bottom: 10px !important;
+    }
+
+    /* 2. Search bar ko poori width (100%) denge taaki baki cheezein dabey nahi */
+    .nav-search {
+        width: 100% !important;
+        margin-top: 10px !important;
+    }
+
+    /* 3. Panel (Today's Deals waali line) ko space dene ke liye */
+    .panel {
+        height: auto !important;
+        padding: 10px !important;
+        flex-wrap: wrap !important; /* Isse links toot kar niche aayenge, ek ke upar ek nahi chadhenge */
+        gap: 8px !important;
+    }
+
+    /* 4. Hero Section aur uske andar ka message text */
+    .hero-section {
+        height: auto !important;
+        min-height: 250px !important; /* Isse blue background wapas dikhne lagega */
+        padding-bottom: 20px !important;
+    }
+
+    .hero-msg {
+        width: 90% !important; /* White strip mobile screen me fit ho jayegi */
+        font-size: 0.85rem !important; /* Text thoda chota ho jayega */
+    }
+
+    /* 5. Main cards section */
+    .shop-section {
+        grid-template-columns: 1fr !important; /* Agar grid use kiya hai toh ek column banega */
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .box {
+        width: 90% !important;
+        height: auto !important;
+    }
+}
